@@ -1,0 +1,20 @@
+/* SIDE NAVBAR */
+.profile-btn,
+.film-lists-btn,
+.your-tickets-btn,
+.theatres-btn,
+.logout-btn {
+    -fx-background-color: transparent;
+    -fx-border-width: 1px 0 1px 0;
+    -fx-border-color: lightgray;
+}
+
+.profile-btn:hover,
+.film-lists-btn:hover,
+.your-tickets-btn:hover,
+.theatres-btn:hover,
+.logout-btn:hover {
+    -fx-border-width: 1px;
+    -fx-border-color: black;
+    -fx-cursor: hand;
+}

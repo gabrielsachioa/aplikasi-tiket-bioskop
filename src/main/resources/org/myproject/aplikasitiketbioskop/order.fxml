@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+
+<VBox prefHeight="555.0" prefWidth="921.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.myproject.aplikasitiketbioskop.controller.OrderController">
+   <children>
+      <Label text="Form Pemesanan Tiket" />
+      <TextField promptText="Masukkan Nama Lengkap" />
+      <DatePicker promptText="DD-MM-YYYY" />
+      <ComboBox prefWidth="150.0" promptText="Select Studio" />
+      <ComboBox prefWidth="150.0" promptText="Pilih jam tayang" />
+      <Spinner />
+      <Button mnemonicParsing="false" onAction="#handleSeat" text="Select a Seat" />
+   </children>
+</VBox>
